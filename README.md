@@ -79,7 +79,7 @@ project/
 │── README.md
 │── .gitignore
 
----
+-----
 
 ## ⚙️ Processing Rules
 
